@@ -74,6 +74,32 @@ section h3 {
   margin-bottom: 8px;
 }
 
+.activity-card h5 {
+  margin: 12px 0 6px;
+}
+
+.participant-list {
+  list-style: none;
+}
+
+.participant-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-top: 8px;
+}
+
+.unregister-button {
+  padding: 6px 10px;
+  font-size: 14px;
+}
+
+.unregister-button:disabled {
+  cursor: wait;
+  opacity: 0.6;
+}
+
 .form-group {
   margin-bottom: 15px;
 }
